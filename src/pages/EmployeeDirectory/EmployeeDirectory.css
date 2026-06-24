@@ -1,0 +1,596 @@
+/* ==========================================================================
+   Employee Directory Page
+   ========================================================================== */
+
+.employee-directory{
+  display:flex;
+  flex-direction:column;
+  gap:36px;
+
+  min-height:100%;
+  padding:36px;
+
+  background:#f4f7fb;
+}
+
+/* ==========================================================================
+   Welcome Banner
+   ========================================================================== */
+
+.employee-directory__welcome{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  gap:40px;
+
+  padding:36px;
+
+  background:linear-gradient(135deg,#ffffff,#eef5ff);
+
+  border:1px solid #e4ebf5;
+  border-radius:22px;
+
+  box-shadow:0 12px 28px rgba(15,23,42,.06);
+}
+
+.employee-directory__welcome-content{
+  flex:1;
+}
+
+.employee-directory__tag{
+
+  display:inline-block;
+
+  margin-bottom:14px;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#dbeafe;
+
+  color:#2563eb;
+
+  font-size:.8rem;
+
+  font-weight:600;
+}
+
+.employee-directory__title{
+
+  margin-bottom:14px;
+
+  color:#1e293b;
+
+  font-size:2.3rem;
+
+  font-weight:700;
+}
+
+.employee-directory__description{
+
+  max-width:650px;
+
+  color:#64748b;
+
+  line-height:1.8;
+}
+
+/* ==========================================================================
+   Summary Cards
+   ========================================================================== */
+
+.employee-directory__summary{
+
+  display:flex;
+
+  gap:18px;
+}
+
+.employee-directory__summary-card{
+
+  min-width:170px;
+
+  padding:24px;
+
+  background:#ffffff;
+
+  border:1px solid #e5edf6;
+
+  border-radius:18px;
+
+  text-align:center;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.employee-directory__summary-card:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:0 18px 36px rgba(37,99,235,.12);
+}
+
+.employee-directory__summary-value{
+
+  margin-bottom:8px;
+
+  color:#2563eb;
+
+  font-size:2rem;
+
+  font-weight:700;
+}
+
+.employee-directory__summary-label{
+
+  color:#64748b;
+
+  font-size:.9rem;
+}
+/* ==========================================================================
+   Content Section
+   ========================================================================== */
+
+.employee-directory__content{
+
+  padding:34px;
+
+  background:#ffffff;
+
+  border:1px solid #e5edf6;
+  border-radius:22px;
+
+  box-shadow:0 12px 30px rgba(15,23,42,.06);
+}
+
+.employee-directory__section-title{
+
+  margin-bottom:30px;
+  padding-bottom:16px;
+
+  color:#1e293b;
+
+  font-size:1.45rem;
+
+  font-weight:700;
+
+  border-bottom:1px solid #edf2f7;
+}
+
+/* ==========================================================================
+   Employee Grid
+   ========================================================================== */
+
+.employee-directory__list{
+
+  display:grid;
+
+  grid-template-columns:repeat(2,minmax(0,1fr));
+
+  gap:28px;
+}
+
+/* ==========================================================================
+   Employee Card
+   ========================================================================== */
+
+.employee-directory__card{
+
+  position:relative;
+
+  display:flex;
+  flex-direction:column;
+
+  background:#ffffff;
+
+  border:1px solid #e6edf5;
+  border-radius:20px;
+
+  overflow:hidden;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.employee-directory__card::before{
+
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:0;
+
+  width:6px;
+  height:100%;
+
+  background:linear-gradient(
+      to bottom,
+      #2563eb,
+      #60a5fa
+  );
+}
+
+.employee-directory__card:hover{
+
+  transform:translateY(-6px);
+
+  border-color:#2563eb;
+
+  box-shadow:0 20px 40px rgba(37,99,235,.14);
+}
+
+/* ==========================================================================
+   Employee Header
+   ========================================================================== */
+
+.employee-directory__card-header{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+
+  gap:18px;
+
+  padding:28px 28px 0;
+}
+
+.employee-directory__profile{
+
+  display:flex;
+  align-items:center;
+
+  gap:18px;
+}
+
+.employee-directory__avatar{
+
+  width:72px;
+  height:72px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  border:4px solid #eef4ff;
+
+  transition:.3s ease;
+}
+
+.employee-directory__card:hover
+.employee-directory__avatar{
+
+  transform:scale(1.05);
+}
+
+.employee-directory__profile-info{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:6px;
+}
+
+.employee-directory__name{
+
+  color:#1e293b;
+
+  font-size:1.15rem;
+
+  font-weight:700;
+}
+
+.employee-directory__designation{
+
+  color:#64748b;
+
+  font-size:.92rem;
+}
+
+/* ==========================================================================
+   Badges
+   ========================================================================== */
+
+.employee-directory__badges{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:10px;
+
+  align-items:flex-end;
+}
+
+.employee-directory__department{
+
+  padding:6px 14px;
+
+  background:#eef4ff;
+
+  color:#2563eb;
+
+  border-radius:999px;
+
+  font-size:.78rem;
+
+  font-weight:600;
+}
+
+.employee-directory__status{
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  font-size:.78rem;
+
+  font-weight:600;
+}
+
+.employee-directory__status--active{
+
+  background:#dcfce7;
+
+  color:#15803d;
+}
+
+.employee-directory__status--remote{
+
+  background:#dbeafe;
+
+  color:#2563eb;
+}
+
+.employee-directory__status--leave{
+
+  background:#fef3c7;
+
+  color:#d97706;
+}
+
+/* ==========================================================================
+   Employee Details
+   ========================================================================== */
+
+.employee-directory__details{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:14px;
+
+  margin:24px 28px;
+}
+
+.employee-directory__detail{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding-bottom:10px;
+
+  border-bottom:1px solid #edf2f7;
+}
+
+.employee-directory__detail strong{
+
+  color:#64748b;
+
+  font-size:.85rem;
+
+  font-weight:600;
+}
+
+.employee-directory__detail span{
+
+  color:#1e293b;
+
+  font-size:.92rem;
+
+  font-weight:500;
+
+  text-align:right;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.employee-directory__footer{
+
+  display:flex;
+
+  gap:14px;
+
+  margin:0 28px 28px;
+
+  padding-top:20px;
+
+  border-top:1px solid #edf2f7;
+}
+
+.employee-directory__info-box{
+
+  flex:1;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  padding:14px;
+
+  background:#f8fafc;
+
+  border-radius:12px;
+
+  transition:.3s ease;
+}
+
+.employee-directory__info-box:hover{
+
+  border:1px solid #2563eb;
+}
+
+.employee-directory__info-label{
+
+  color:#64748b;
+
+  font-size:.75rem;
+}
+
+.employee-directory__info-value{
+
+  margin-top:4px;
+
+  color:#2563eb;
+
+  font-size:.95rem;
+
+  font-weight:700;
+}
+/* ==========================================================================
+   Responsive Layout
+   ========================================================================== */
+
+@media (max-width:1024px){
+
+  .employee-directory{
+    padding:28px;
+    gap:28px;
+  }
+
+  .employee-directory__welcome{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .employee-directory__summary{
+    width:100%;
+  }
+
+  .employee-directory__summary-card{
+    flex:1;
+  }
+
+  .employee-directory__list{
+    grid-template-columns:1fr;
+  }
+}
+
+/* ==========================================================================
+   Mobile Layout
+   ========================================================================== */
+
+@media (max-width:768px){
+
+  .employee-directory{
+    padding:20px;
+    gap:24px;
+  }
+
+  .employee-directory__welcome,
+  .employee-directory__content{
+    padding:24px;
+  }
+
+  .employee-directory__title{
+    font-size:1.9rem;
+  }
+
+  .employee-directory__description{
+    font-size:.95rem;
+  }
+
+  .employee-directory__summary{
+    flex-direction:column;
+    width:100%;
+  }
+
+  .employee-directory__summary-card{
+    width:100%;
+  }
+
+  .employee-directory__card-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:18px;
+  }
+
+  .employee-directory__profile{
+    width:100%;
+  }
+
+  .employee-directory__badges{
+    align-items:flex-start;
+  }
+
+  .employee-directory__detail{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:6px;
+  }
+
+  .employee-directory__detail span{
+    text-align:left;
+  }
+
+  .employee-directory__footer{
+    flex-direction:column;
+  }
+
+  .employee-directory__info-box{
+    width:100%;
+  }
+}
+
+/* ==========================================================================
+   Small UI Enhancements
+   ========================================================================== */
+
+.employee-directory__summary-value,
+.employee-directory__name{
+  letter-spacing:-0.3px;
+}
+
+.employee-directory__summary-card:hover
+.employee-directory__summary-value{
+
+  transform:scale(1.08);
+
+  transition:.3s ease;
+}
+
+.employee-directory__card:hover
+.employee-directory__department{
+
+  background:#2563eb;
+
+  color:#ffffff;
+}
+
+.employee-directory__card:hover
+.employee-directory__info-box{
+
+  background:#eef5ff;
+}
+
+.employee-directory__card:hover
+.employee-directory__detail strong{
+
+  color:#2563eb;
+}
+
+.employee-directory__status,
+.employee-directory__department,
+.employee-directory__info-box,
+.employee-directory__avatar{
+
+  transition:.3s ease;
+}

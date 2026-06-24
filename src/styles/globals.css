@@ -1,0 +1,84 @@
+/* Global Styles */
+
+body {
+  background-color: var(--body-bg);
+  color: var(--text-dark);
+  transition: background-color var(--transition),
+              color var(--transition);
+}
+
+/* Buttons */
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  border: 0;
+  outline: none;
+  background: transparent;
+  cursor: pointer;
+  transition: opacity var(--transition),
+              transform var(--transition);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+/* Layout Container */
+
+.container {
+  width: min(1400px, 92%);
+  margin-inline: auto;
+}
+
+/* Flex Utilities */
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Utility Classes */
+
+.pointer {
+  cursor: pointer;
+}
+
+.transition {
+  transition: var(--transition);
+}
+
+.hidden {
+  display: none !important;
+}

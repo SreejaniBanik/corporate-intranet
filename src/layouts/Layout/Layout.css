@@ -1,0 +1,54 @@
+/* Main Layout */
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--body-bg);
+}
+
+/* Sidebar */
+
+.sidebar-section {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--card-bg);
+  border-right: 1px solid var(--border-color);
+}
+
+/* Right Content */
+
+.content-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Top Navigation */
+
+.top-navbar {
+  min-height: 70px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--card-bg);
+}
+
+/* Main Content */
+
+.page-content {
+  flex: 1;
+  padding: var(--space-xl);
+  background: var(--body-bg);
+  overflow-y: auto;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .sidebar-section {
+    display: none;
+  }
+
+  .page-content {
+    padding: var(--space-lg);
+  }
+}

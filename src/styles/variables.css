@@ -1,0 +1,59 @@
+:root {
+  /* Brand */
+  --primary-color: #2563eb;
+  --primary-hover: #1e40af;
+  --secondary-color: #14b8a6;
+
+  /* Status */
+  --success-color: #22c55e;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+
+  /* Background */
+  --body-bg: #f5f7fb;
+  --card-bg: #ffffff;
+  --hover-bg: #eef4ff;
+
+  /* Text */
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+  --text-white: #ffffff;
+
+  /* Borders */
+  --border-color: #e5e7eb;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 6px 15px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 30px rgba(0, 0, 0, 0.12);
+
+  /* Font Sizes */
+  --fs-small: 0.875rem;
+  --fs-base: 1rem;
+  --fs-medium: 1.125rem;
+  --fs-large: 1.5rem;
+  --fs-xl: 2rem;
+
+  /* Font Weight */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+
+  /* Transition */
+  --transition: all 0.3s ease;
+}

@@ -1,0 +1,558 @@
+/* ==========================================================================
+   Knowledge Hub Page
+   ========================================================================== */
+
+.knowledge-hub {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  min-height: 100%;
+  padding: 36px;
+
+  background: #f4f7fb;
+}
+
+/* ==========================================================================
+   Welcome Banner
+   ========================================================================== */
+
+.knowledge-hub__welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  padding: 36px;
+
+  background: linear-gradient(135deg,#ffffff,#eef5ff);
+
+  border: 1px solid #e4ebf5;
+  border-radius: 22px;
+
+  box-shadow: 0 12px 28px rgba(15,23,42,.06);
+}
+
+.knowledge-hub__welcome-content{
+  flex:1;
+}
+
+.knowledge-hub__tag{
+
+  display:inline-block;
+
+  margin-bottom:14px;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#dbeafe;
+
+  color:#2563eb;
+
+  font-size:.8rem;
+
+  font-weight:600;
+}
+
+.knowledge-hub__title{
+
+  margin-bottom:14px;
+
+  color:#1e293b;
+
+  font-size:2.3rem;
+
+  font-weight:700;
+}
+
+.knowledge-hub__description{
+
+  max-width:650px;
+
+  color:#64748b;
+
+  line-height:1.8;
+}
+
+/* ==========================================================================
+   Summary Cards
+   ========================================================================== */
+
+.knowledge-hub__summary{
+
+  display:flex;
+
+  gap:18px;
+}
+
+.knowledge-hub__summary-card{
+
+  min-width:170px;
+
+  padding:24px;
+
+  background:#ffffff;
+
+  border:1px solid #e5edf6;
+
+  border-radius:18px;
+
+  text-align:center;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.knowledge-hub__summary-card:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:0 18px 36px rgba(37,99,235,.12);
+}
+
+.knowledge-hub__summary-value{
+
+  margin-bottom:8px;
+
+  color:#2563eb;
+
+  font-size:2rem;
+
+  font-weight:700;
+}
+
+.knowledge-hub__summary-label{
+
+  color:#64748b;
+
+  font-size:.9rem;
+}
+/* ==========================================================================
+   Content Section
+   ========================================================================== */
+
+.knowledge-hub__content{
+
+  padding:34px;
+
+  background:#ffffff;
+
+  border:1px solid #e5edf6;
+  border-radius:22px;
+
+  box-shadow:0 12px 30px rgba(15,23,42,.06);
+}
+
+.knowledge-hub__section-title{
+
+  margin-bottom:30px;
+  padding-bottom:16px;
+
+  color:#1e293b;
+
+  font-size:1.45rem;
+
+  font-weight:700;
+
+  border-bottom:1px solid #edf2f7;
+}
+
+/* ==========================================================================
+   Resource Grid
+   ========================================================================== */
+
+.knowledge-hub__list{
+
+  display:grid;
+
+  grid-template-columns:repeat(2,minmax(0,1fr));
+
+  gap:28px;
+}
+
+/* ==========================================================================
+   Resource Card
+   ========================================================================== */
+
+.knowledge-hub__card{
+
+  position:relative;
+
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+
+  padding:28px;
+
+  background:#ffffff;
+
+  border:1px solid #e6edf5;
+  border-radius:20px;
+
+  overflow:hidden;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.knowledge-hub__card::before{
+
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:0;
+
+  width:6px;
+  height:100%;
+
+  background:linear-gradient(
+      to bottom,
+      #2563eb,
+      #60a5fa
+  );
+}
+
+.knowledge-hub__card:hover{
+
+  transform:translateY(-6px);
+
+  border-color:#2563eb;
+
+  box-shadow:0 20px 40px rgba(37,99,235,.14);
+}
+
+/* ==========================================================================
+   Card Header
+   ========================================================================== */
+
+.knowledge-hub__card-header{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+
+  gap:18px;
+}
+
+.knowledge-hub__badges{
+
+  display:flex;
+
+  gap:12px;
+
+  flex-wrap:wrap;
+}
+
+.knowledge-hub__category{
+
+  padding:6px 14px;
+
+  background:#eef4ff;
+
+  color:#2563eb;
+
+  border-radius:999px;
+
+  font-size:.78rem;
+
+  font-weight:600;
+}
+
+.knowledge-hub__difficulty{
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  font-size:.78rem;
+
+  font-weight:600;
+}
+
+.knowledge-hub__difficulty--beginner{
+
+  background:#dcfce7;
+
+  color:#15803d;
+}
+
+.knowledge-hub__difficulty--intermediate{
+
+  background:#dbeafe;
+
+  color:#2563eb;
+}
+
+.knowledge-hub__difficulty--advanced{
+
+  background:#fef3c7;
+
+  color:#d97706;
+}
+
+.knowledge-hub__date{
+
+  padding:6px 12px;
+
+  background:#f8fafc;
+
+  border-radius:10px;
+
+  color:#64748b;
+
+  font-size:.82rem;
+
+  font-weight:500;
+}
+
+/* ==========================================================================
+   Resource Details
+   ========================================================================== */
+
+.knowledge-hub__resource-title{
+
+  color:#1e293b;
+
+  font-size:1.18rem;
+
+  font-weight:700;
+
+  line-height:1.5;
+}
+
+.knowledge-hub__author-section{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:4px;
+}
+
+.knowledge-hub__author-label{
+
+  color:#64748b;
+
+  font-size:.75rem;
+
+  text-transform:uppercase;
+
+  letter-spacing:.08em;
+}
+
+.knowledge-hub__author{
+
+  color:#1e293b;
+
+  font-size:.95rem;
+
+  font-weight:600;
+}
+
+.knowledge-hub__description-text{
+
+  color:#475569;
+
+  font-size:.96rem;
+
+  line-height:1.8;
+
+  flex:1;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.knowledge-hub__footer{
+
+  display:flex;
+
+  gap:14px;
+
+  margin-top:auto;
+
+  padding-top:18px;
+
+  border-top:1px solid #edf2f7;
+}
+
+.knowledge-hub__info-box{
+
+  flex:1;
+
+  display:flex;
+  flex-direction:column;
+
+  align-items:center;
+
+  padding:12px;
+
+  background:#f8fafc;
+
+  border-radius:12px;
+}
+
+.knowledge-hub__info-label{
+
+  color:#64748b;
+
+  font-size:.75rem;
+}
+
+.knowledge-hub__info-value{
+
+  margin-top:4px;
+
+  color:#2563eb;
+
+  font-size:.95rem;
+
+  font-weight:700;
+}
+/* ==========================================================================
+   Responsive Layout
+   ========================================================================== */
+
+@media (max-width:1024px){
+
+  .knowledge-hub{
+    padding:28px;
+    gap:28px;
+  }
+
+  .knowledge-hub__welcome{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .knowledge-hub__summary{
+    width:100%;
+  }
+
+  .knowledge-hub__summary-card{
+    flex:1;
+  }
+
+  .knowledge-hub__list{
+    grid-template-columns:1fr;
+  }
+}
+
+/* ==========================================================================
+   Mobile Layout
+   ========================================================================== */
+
+@media (max-width:768px){
+
+  .knowledge-hub{
+    padding:20px;
+    gap:24px;
+  }
+
+  .knowledge-hub__welcome,
+  .knowledge-hub__content{
+    padding:24px;
+  }
+
+  .knowledge-hub__title{
+    font-size:1.9rem;
+  }
+
+  .knowledge-hub__description{
+    font-size:.95rem;
+  }
+
+  .knowledge-hub__summary{
+    flex-direction:column;
+    width:100%;
+  }
+
+  .knowledge-hub__summary-card{
+    width:100%;
+  }
+
+  .knowledge-hub__card{
+    padding:22px;
+  }
+
+  .knowledge-hub__card-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+
+  .knowledge-hub__badges{
+    width:100%;
+  }
+
+  .knowledge-hub__date{
+    align-self:flex-start;
+  }
+
+  .knowledge-hub__footer{
+    flex-direction:column;
+  }
+
+  .knowledge-hub__info-box{
+    width:100%;
+  }
+}
+
+/* ==========================================================================
+   Small UI Enhancements
+   ========================================================================== */
+
+.knowledge-hub__summary-value,
+.knowledge-hub__resource-title{
+  letter-spacing:-0.3px;
+}
+
+.knowledge-hub__description-text{
+  flex:1;
+}
+
+.knowledge-hub__summary-card:hover
+.knowledge-hub__summary-value{
+  transform:scale(1.08);
+  transition:.3s ease;
+}
+
+.knowledge-hub__category,
+.knowledge-hub__difficulty,
+.knowledge-hub__date,
+.knowledge-hub__info-box{
+  transition:.3s ease;
+}
+
+.knowledge-hub__card:hover
+.knowledge-hub__category{
+  background:#2563eb;
+  color:#ffffff;
+}
+
+.knowledge-hub__card:hover
+.knowledge-hub__date{
+  background:#eef4ff;
+  color:#2563eb;
+}
+
+.knowledge-hub__card:hover
+.knowledge-hub__resource-title{
+  color:#2563eb;
+}
+
+.knowledge-hub__card:hover
+.knowledge-hub__info-box{
+  background:#eef4ff;
+}
+
+.knowledge-hub__card:hover
+.knowledge-hub__info-value{
+  color:#1d4ed8;
+}

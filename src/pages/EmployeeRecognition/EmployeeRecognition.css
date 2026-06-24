@@ -1,0 +1,539 @@
+/* ==========================================================================
+   Employee Recognition Page
+   ========================================================================== */
+
+.employee-recognition {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  min-height: 100%;
+  padding: 36px;
+
+  background: #f4f7fb;
+}
+
+/* ==========================================================================
+   Welcome Banner
+   ========================================================================== */
+
+.employee-recognition__welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  padding: 36px;
+
+  background: linear-gradient(135deg,#ffffff,#eef5ff);
+
+  border: 1px solid #e4ebf5;
+  border-radius: 22px;
+
+  box-shadow: 0 12px 28px rgba(15,23,42,.06);
+}
+
+.employee-recognition__welcome-content{
+  flex:1;
+}
+
+.employee-recognition__tag{
+
+  display:inline-block;
+
+  margin-bottom:14px;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#dbeafe;
+
+  color:#2563eb;
+
+  font-size:.8rem;
+
+  font-weight:600;
+}
+
+.employee-recognition__title{
+
+  margin-bottom:14px;
+
+  color:#1e293b;
+
+  font-size:2.3rem;
+
+  font-weight:700;
+}
+
+.employee-recognition__description{
+
+  max-width:650px;
+
+  color:#64748b;
+
+  line-height:1.8;
+}
+
+/* ==========================================================================
+   Summary Cards
+   ========================================================================== */
+
+.employee-recognition__summary{
+
+  display:flex;
+
+  gap:18px;
+}
+
+.employee-recognition__summary-card{
+
+  min-width:170px;
+
+  padding:24px;
+
+  background:#ffffff;
+
+  border:1px solid #e5edf6;
+
+  border-radius:18px;
+
+  text-align:center;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.employee-recognition__summary-card:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:0 18px 36px rgba(37,99,235,.12);
+}
+
+.employee-recognition__summary-value{
+
+  margin-bottom:8px;
+
+  color:#2563eb;
+
+  font-size:2rem;
+
+  font-weight:700;
+}
+
+.employee-recognition__summary-label{
+
+  color:#64748b;
+
+  font-size:.9rem;
+}
+/* ==========================================================================
+   Content Section
+   ========================================================================== */
+
+.employee-recognition__content {
+  padding: 34px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5edf6;
+  border-radius: 22px;
+
+  box-shadow: 0 12px 30px rgba(15,23,42,.06);
+}
+
+.employee-recognition__section-title {
+
+  margin-bottom: 30px;
+  padding-bottom: 16px;
+
+  color: #1e293b;
+
+  font-size: 1.45rem;
+  font-weight: 700;
+
+  border-bottom: 1px solid #edf2f7;
+}
+
+/* ==========================================================================
+   Recognition Grid
+   ========================================================================== */
+
+.employee-recognition__list {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 28px;
+}
+
+/* ==========================================================================
+   Recognition Card
+   ========================================================================== */
+
+.employee-recognition__card {
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  padding: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e7eef6;
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  transition: all .3s ease;
+
+  box-shadow: 0 10px 24px rgba(15,23,42,.05);
+}
+
+.employee-recognition__card::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 6px;
+  height: 100%;
+
+  background: linear-gradient(
+      to bottom,
+      #2563eb,
+      #60a5fa
+  );
+}
+
+.employee-recognition__card:hover {
+
+  transform: translateY(-6px);
+
+  border-color: #2563eb;
+
+  box-shadow: 0 20px 40px rgba(37,99,235,.14);
+}
+
+/* ==========================================================================
+   Card Header
+   ========================================================================== */
+
+.employee-recognition__card-header {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 18px;
+}
+
+.employee-recognition__profile {
+
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+.employee-recognition__avatar {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 68px;
+  height: 68px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+      135deg,
+      #2563eb,
+      #60a5fa
+  );
+
+  color: #ffffff;
+
+  font-size: 1.2rem;
+  font-weight: 700;
+
+  box-shadow: 0 8px 18px rgba(37,99,235,.22);
+}
+
+.employee-recognition__profile-details {
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.employee-recognition__name {
+
+  color: #1e293b;
+
+  font-size: 1.15rem;
+
+  font-weight: 700;
+}
+
+.employee-recognition__designation {
+
+  color: #64748b;
+
+  font-size: .9rem;
+}
+
+.employee-recognition__date {
+
+  padding: 6px 12px;
+
+  background: #f8fafc;
+
+  border-radius: 10px;
+
+  color: #64748b;
+
+  font-size: .82rem;
+
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   Badges
+   ========================================================================== */
+
+.employee-recognition__badges {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.employee-recognition__department {
+
+  padding: 6px 14px;
+
+  background: #eef4ff;
+
+  color: #2563eb;
+
+  border-radius: 999px;
+
+  font-size: .78rem;
+
+  font-weight: 600;
+}
+
+.employee-recognition__award {
+
+  padding: 6px 14px;
+
+  background: #fff7d6;
+
+  color: #b45309;
+
+  border-radius: 999px;
+
+  font-size: .78rem;
+
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Achievement
+   ========================================================================== */
+
+.employee-recognition__achievement {
+
+  color: #475569;
+
+  line-height: 1.8;
+}
+
+/* ==========================================================================
+   Rating
+   ========================================================================== */
+
+.employee-recognition__footer {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: auto;
+
+  padding-top: 18px;
+
+  border-top: 1px solid #edf2f7;
+}
+
+.employee-recognition__rating-title {
+
+  color: #1e293b;
+
+  font-size: .9rem;
+
+  font-weight: 600;
+}
+
+.employee-recognition__rating {
+
+  display: flex;
+
+  gap: 4px;
+}
+
+.employee-recognition__star {
+
+  color: #d1d5db;
+
+  font-size: 20px;
+
+  transition: .3s ease;
+}
+
+.employee-recognition__star--filled {
+
+  color: #fbbf24;
+}
+/* ==========================================================================
+   Responsive Layout
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+
+  .employee-recognition {
+    padding: 28px;
+    gap: 28px;
+  }
+
+  .employee-recognition__welcome {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .employee-recognition__summary {
+    width: 100%;
+  }
+
+  .employee-recognition__summary-card {
+    flex: 1;
+  }
+
+  .employee-recognition__list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Mobile Layout
+   ========================================================================== */
+
+@media (max-width: 768px) {
+
+  .employee-recognition {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .employee-recognition__welcome,
+  .employee-recognition__content {
+    padding: 24px;
+  }
+
+  .employee-recognition__title {
+    font-size: 1.9rem;
+  }
+
+  .employee-recognition__description {
+    font-size: .95rem;
+  }
+
+  .employee-recognition__summary {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .employee-recognition__summary-card {
+    width: 100%;
+  }
+
+  .employee-recognition__card {
+    padding: 22px;
+  }
+
+  .employee-recognition__card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .employee-recognition__profile {
+    width: 100%;
+  }
+
+  .employee-recognition__date {
+    align-self: flex-start;
+  }
+
+  .employee-recognition__footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+/* ==========================================================================
+   Small UI Enhancements
+   ========================================================================== */
+
+.employee-recognition__summary-value,
+.employee-recognition__name {
+  letter-spacing: -0.3px;
+}
+
+.employee-recognition__achievement {
+  flex: 1;
+}
+
+.employee-recognition__summary-card:hover
+.employee-recognition__summary-value {
+  transform: scale(1.08);
+  transition: .3s ease;
+}
+
+.employee-recognition__department,
+.employee-recognition__award,
+.employee-recognition__star {
+  transition: all .3s ease;
+}
+
+.employee-recognition__card:hover
+.employee-recognition__department {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.employee-recognition__card:hover
+.employee-recognition__date {
+  background: #eef4ff;
+  color: #2563eb;
+}
+
+.employee-recognition__card:hover
+.employee-recognition__avatar {
+  transform: scale(1.05);
+}

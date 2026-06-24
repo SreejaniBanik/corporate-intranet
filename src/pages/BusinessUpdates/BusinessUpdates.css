@@ -1,0 +1,450 @@
+/* ==========================================================================
+   Business Updates Page
+   ========================================================================== */
+
+.business-updates {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  min-height: 100%;
+  padding: 36px;
+
+  background: #f4f7fb;
+}
+
+/* ==========================================================================
+   Welcome Banner
+   ========================================================================== */
+
+.business-updates__welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  padding: 36px;
+
+  background: linear-gradient(135deg,#ffffff,#eef5ff);
+
+  border: 1px solid #e4ebf5;
+  border-radius: 22px;
+
+  box-shadow: 0 12px 28px rgba(15,23,42,.06);
+}
+
+.business-updates__welcome-content{
+  flex:1;
+}
+
+.business-updates__tag{
+
+  display:inline-block;
+
+  margin-bottom:14px;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#dbeafe;
+
+  color:#2563eb;
+
+  font-size:.8rem;
+
+  font-weight:600;
+}
+
+.business-updates__title{
+
+  margin-bottom:14px;
+
+  color:#1e293b;
+
+  font-size:2.3rem;
+
+  font-weight:700;
+}
+
+.business-updates__description{
+
+  max-width:650px;
+
+  color:#64748b;
+
+  line-height:1.8;
+}
+
+/* ==========================================================================
+   Summary Cards
+   ========================================================================== */
+
+.business-updates__summary{
+
+  display:flex;
+
+  gap:18px;
+}
+
+.business-updates__summary-card{
+
+  min-width:170px;
+
+  padding:24px;
+
+  background:#fff;
+
+  border:1px solid #e5edf6;
+
+  border-radius:18px;
+
+  text-align:center;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.business-updates__summary-card:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:0 18px 36px rgba(37,99,235,.12);
+}
+
+.business-updates__summary-value{
+
+  margin-bottom:8px;
+
+  color:#2563eb;
+
+  font-size:2rem;
+
+  font-weight:700;
+}
+
+.business-updates__summary-label{
+
+  color:#64748b;
+
+  font-size:.9rem;
+}
+/* ==========================================================================
+   Content Section
+   ========================================================================== */
+
+.business-updates__content {
+  padding: 34px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5edf6;
+  border-radius: 22px;
+
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.business-updates__section-title {
+  margin-bottom: 30px;
+  padding-bottom: 16px;
+
+  color: #1e293b;
+
+  font-size: 1.45rem;
+  font-weight: 700;
+
+  border-bottom: 1px solid #edf2f7;
+}
+
+/* ==========================================================================
+   Updates Grid
+   ========================================================================== */
+
+.business-updates__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* ==========================================================================
+   Business Card
+   ========================================================================== */
+
+.business-updates__card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  padding: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e6edf5;
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  transition: all .3s ease;
+
+  box-shadow: 0 10px 24px rgba(15,23,42,.05);
+}
+
+.business-updates__card::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 6px;
+  height: 100%;
+
+  background: linear-gradient(
+    to bottom,
+    #2563eb,
+    #60a5fa
+  );
+}
+
+.business-updates__card:hover {
+
+  transform: translateY(-6px);
+
+  border-color: #2563eb;
+
+  box-shadow: 0 18px 36px rgba(37,99,235,.12);
+}
+
+/* ==========================================================================
+   Card Header
+   ========================================================================== */
+
+.business-updates__card-header {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 18px;
+}
+
+.business-updates__card-top {
+
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   Department Badge
+   ========================================================================== */
+
+.business-updates__department {
+
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 14px;
+
+  background: #eef4ff;
+
+  color: #2563eb;
+
+  border-radius: 999px;
+
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Status Badge
+   ========================================================================== */
+
+.business-updates__status {
+
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 14px;
+
+  border-radius: 999px;
+
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+.business-updates__status--completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.business-updates__status--progress {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.business-updates__status--ongoing {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* ==========================================================================
+   Date
+   ========================================================================== */
+
+.business-updates__date {
+
+  padding: 6px 12px;
+
+  background: #f8fafc;
+
+  border-radius: 10px;
+
+  color: #64748b;
+
+  font-size: .82rem;
+
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   Card Content
+   ========================================================================== */
+
+.business-updates__card-title {
+
+  color: #1e293b;
+
+  font-size: 1.15rem;
+
+  font-weight: 700;
+
+  line-height: 1.5;
+}
+
+.business-updates__card-description {
+
+  color: #475569;
+
+  font-size: .96rem;
+
+  line-height: 1.8;
+}
+/* ==========================================================================
+   Responsive Layout
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+
+  .business-updates {
+    padding: 28px;
+    gap: 28px;
+  }
+
+  .business-updates__welcome {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .business-updates__summary {
+    width: 100%;
+  }
+
+  .business-updates__summary-card {
+    flex: 1;
+  }
+
+  .business-updates__list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Mobile Layout
+   ========================================================================== */
+
+@media (max-width: 768px) {
+
+  .business-updates {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .business-updates__welcome,
+  .business-updates__content {
+    padding: 24px;
+  }
+
+  .business-updates__title {
+    font-size: 1.9rem;
+  }
+
+  .business-updates__description {
+    font-size: .95rem;
+  }
+
+  .business-updates__summary {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .business-updates__summary-card {
+    width: 100%;
+  }
+
+  .business-updates__card {
+    padding: 22px;
+  }
+
+  .business-updates__card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .business-updates__card-top {
+    width: 100%;
+  }
+
+  .business-updates__date {
+    align-self: flex-start;
+  }
+}
+
+/* ==========================================================================
+   Small UI Enhancements
+   ========================================================================== */
+
+.business-updates__summary-value,
+.business-updates__card-title {
+  letter-spacing: -0.3px;
+}
+
+.business-updates__card-description {
+  flex: 1;
+}
+
+.business-updates__summary-card:hover .business-updates__summary-value {
+  transform: scale(1.08);
+  transition: 0.3s ease;
+}
+
+.business-updates__department,
+.business-updates__status {
+  transition: all 0.3s ease;
+}
+
+.business-updates__card:hover .business-updates__department {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.business-updates__card:hover .business-updates__date {
+  background: #eef4ff;
+  color: #2563eb;
+}

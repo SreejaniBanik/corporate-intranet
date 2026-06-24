@@ -1,0 +1,531 @@
+/* ==========================================================================
+   Community Forum Page
+   ========================================================================== */
+
+.community-forum {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  min-height: 100%;
+  padding: 36px;
+
+  background: #f4f7fb;
+}
+
+/* ==========================================================================
+   Welcome Banner
+   ========================================================================== */
+
+.community-forum__welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  padding: 36px;
+
+  background: linear-gradient(135deg,#ffffff,#eef5ff);
+
+  border: 1px solid #e4ebf5;
+  border-radius: 22px;
+
+  box-shadow: 0 12px 28px rgba(15,23,42,.06);
+}
+
+.community-forum__welcome-content{
+  flex:1;
+}
+
+.community-forum__tag{
+
+  display:inline-block;
+
+  margin-bottom:14px;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#dbeafe;
+
+  color:#2563eb;
+
+  font-size:.8rem;
+
+  font-weight:600;
+}
+
+.community-forum__title{
+
+  margin-bottom:14px;
+
+  color:#1e293b;
+
+  font-size:2.3rem;
+
+  font-weight:700;
+}
+
+.community-forum__description{
+
+  max-width:650px;
+
+  color:#64748b;
+
+  line-height:1.8;
+}
+
+/* ==========================================================================
+   Summary Cards
+   ========================================================================== */
+
+.community-forum__summary{
+
+  display:flex;
+
+  gap:18px;
+}
+
+.community-forum__summary-card{
+
+  min-width:170px;
+
+  padding:24px;
+
+  background:#ffffff;
+
+  border:1px solid #e5edf6;
+
+  border-radius:18px;
+
+  text-align:center;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.community-forum__summary-card:hover{
+
+  transform:translateY(-5px);
+
+  box-shadow:0 18px 36px rgba(37,99,235,.12);
+}
+
+.community-forum__summary-value{
+
+  margin-bottom:8px;
+
+  color:#2563eb;
+
+  font-size:2rem;
+
+  font-weight:700;
+}
+
+.community-forum__summary-label{
+
+  color:#64748b;
+
+  font-size:.9rem;
+}
+/* ==========================================================================
+   Content Section
+   ========================================================================== */
+
+.community-forum__content{
+  padding:34px;
+
+  background:#ffffff;
+
+  border:1px solid #e5edf6;
+  border-radius:22px;
+
+  box-shadow:0 12px 30px rgba(15,23,42,.06);
+}
+
+.community-forum__section-title{
+
+  margin-bottom:30px;
+  padding-bottom:16px;
+
+  color:#1e293b;
+
+  font-size:1.45rem;
+  font-weight:700;
+
+  border-bottom:1px solid #edf2f7;
+}
+
+/* ==========================================================================
+   Discussion Grid
+   ========================================================================== */
+
+.community-forum__list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:28px;
+}
+
+/* ==========================================================================
+   Discussion Card
+   ========================================================================== */
+
+.community-forum__card{
+
+  position:relative;
+
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+
+  padding:28px;
+
+  background:#ffffff;
+
+  border:1px solid #e6edf5;
+  border-radius:20px;
+
+  overflow:hidden;
+
+  transition:.3s ease;
+
+  box-shadow:0 10px 24px rgba(15,23,42,.05);
+}
+
+.community-forum__card::before{
+
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:0;
+
+  width:6px;
+  height:100%;
+
+  background:linear-gradient(
+    to bottom,
+    #2563eb,
+    #60a5fa
+  );
+}
+
+.community-forum__card:hover{
+
+  transform:translateY(-6px);
+
+  border-color:#2563eb;
+
+  box-shadow:0 20px 40px rgba(37,99,235,.14);
+}
+
+/* ==========================================================================
+   Card Header
+   ========================================================================== */
+
+.community-forum__card-header{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+
+  gap:18px;
+}
+
+.community-forum__badges{
+
+  display:flex;
+  gap:12px;
+}
+
+.community-forum__category{
+
+  padding:6px 14px;
+
+  background:#eef4ff;
+
+  color:#2563eb;
+
+  border-radius:999px;
+
+  font-size:.78rem;
+  font-weight:600;
+}
+
+.community-forum__date{
+
+  padding:6px 12px;
+
+  background:#f8fafc;
+
+  border-radius:10px;
+
+  color:#64748b;
+
+  font-size:.82rem;
+
+  font-weight:500;
+}
+
+/* ==========================================================================
+   Discussion Details
+   ========================================================================== */
+
+.community-forum__discussion-title{
+
+  color:#1e293b;
+
+  font-size:1.18rem;
+
+  font-weight:700;
+
+  line-height:1.5;
+}
+
+.community-forum__author-section{
+
+  display:flex;
+  flex-direction:column;
+
+  gap:4px;
+}
+
+.community-forum__author-label{
+
+  color:#64748b;
+
+  font-size:.75rem;
+
+  text-transform:uppercase;
+
+  letter-spacing:.08em;
+}
+
+.community-forum__author{
+
+  color:#1e293b;
+
+  font-size:.95rem;
+
+  font-weight:600;
+}
+
+.community-forum__preview{
+
+  color:#475569;
+
+  font-size:.96rem;
+
+  line-height:1.8;
+
+  flex:1;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.community-forum__footer{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  margin-top:auto;
+
+  padding-top:18px;
+
+  border-top:1px solid #edf2f7;
+}
+
+.community-forum__stats{
+
+  display:flex;
+
+  gap:14px;
+}
+
+.community-forum__stat-box{
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  min-width:72px;
+
+  padding:10px 14px;
+
+  background:#f8fafc;
+
+  border-radius:12px;
+}
+
+.community-forum__stat-value{
+
+  color:#2563eb;
+
+  font-size:1.1rem;
+
+  font-weight:700;
+}
+
+.community-forum__stat-label{
+
+  margin-top:2px;
+
+  color:#64748b;
+
+  font-size:.75rem;
+}
+
+.community-forum__activity{
+
+  color:#64748b;
+
+  font-size:.85rem;
+
+  font-weight:500;
+}
+/* ==========================================================================
+   Responsive Layout
+   ========================================================================== */
+
+@media (max-width:1024px){
+
+  .community-forum{
+    padding:28px;
+    gap:28px;
+  }
+
+  .community-forum__welcome{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .community-forum__summary{
+    width:100%;
+  }
+
+  .community-forum__summary-card{
+    flex:1;
+  }
+
+  .community-forum__list{
+    grid-template-columns:1fr;
+  }
+}
+
+/* ==========================================================================
+   Mobile Layout
+   ========================================================================== */
+
+@media (max-width:768px){
+
+  .community-forum{
+    padding:20px;
+    gap:24px;
+  }
+
+  .community-forum__welcome,
+  .community-forum__content{
+    padding:24px;
+  }
+
+  .community-forum__title{
+    font-size:1.9rem;
+  }
+
+  .community-forum__description{
+    font-size:.95rem;
+  }
+
+  .community-forum__summary{
+    flex-direction:column;
+    width:100%;
+  }
+
+  .community-forum__summary-card{
+    width:100%;
+  }
+
+  .community-forum__card{
+    padding:22px;
+  }
+
+  .community-forum__card-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+
+  .community-forum__footer{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:14px;
+  }
+
+  .community-forum__stats{
+    width:100%;
+    justify-content:flex-start;
+    flex-wrap:wrap;
+  }
+
+  .community-forum__activity{
+    align-self:flex-start;
+  }
+}
+
+/* ==========================================================================
+   Small UI Enhancements
+   ========================================================================== */
+
+.community-forum__summary-value,
+.community-forum__discussion-title{
+  letter-spacing:-0.3px;
+}
+
+.community-forum__preview{
+  flex:1;
+}
+
+.community-forum__summary-card:hover
+.community-forum__summary-value{
+  transform:scale(1.08);
+  transition:.3s ease;
+}
+
+.community-forum__category,
+.community-forum__date,
+.community-forum__stat-box{
+  transition:.3s ease;
+}
+
+.community-forum__card:hover
+.community-forum__category{
+  background:#2563eb;
+  color:#ffffff;
+}
+
+.community-forum__card:hover
+.community-forum__date{
+  background:#eef4ff;
+  color:#2563eb;
+}
+
+.community-forum__card:hover
+.community-forum__discussion-title{
+  color:#2563eb;
+}
+
+.community-forum__card:hover
+.community-forum__stat-box{
+  background:#eef4ff;
+}
+
+.community-forum__card:hover
+.community-forum__stat-value{
+  color:#1d4ed8;
+}
